@@ -131,7 +131,7 @@ const Navbar = () => {
           </div>
 
           <a
-            href="/Ashish_Pimpalshende.pdf"
+            href="/Ashish_Pimpalshende_Software_Developer_Resume"
             download
             className="hidden items-center gap-2 rounded-full bg-white px-[18px] py-2.5 font-semibold text-black no-underline transition-all duration-[350ms] hover:-translate-y-[3px] hover:shadow-[0_15px_35px_rgba(255,255,255,0.15)] lg:flex"
           >
