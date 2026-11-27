@@ -130,14 +130,15 @@ const Navbar = () => {
             Available
           </div>
 
-          <a
-            href="/Ashish_Pimpalshende_Software_Developer_Resume"
-            download ="Ashish_Pimpalshende_Software_Developer_Resume.pdf"
-            className="hidden items-center gap-2 rounded-full bg-white px-[18px] py-2.5 font-semibold text-black no-underline transition-all duration-[350ms] hover:-translate-y-[3px] hover:shadow-[0_15px_35px_rgba(255,255,255,0.15)] lg:flex"
-          >
-            <Download size={16} />
-            Resume
-          </a>
+        <a
+  href="/Ashish_Pimpalshende_Software_Developer_Resume.pdf"
+  download="Ashish_Pimpalshende_Software_Developer_Resume.pdf"
+  className="hidden items-center gap-2 rounded-full bg-white px-[18px] py-2.5 font-semibold text-black no-underline transition-all duration-[350ms] hover:-translate-y-[3px] hover:shadow-[0_15px_35px_rgba(255,255,255,0.15)] lg:flex"
+>
+  <Download size={16} />
+  Resume
+</a>
+
 
           {/* Hamburger */}
           <button
